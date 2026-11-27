@@ -230,3 +230,7 @@ Regularly track revenue concentration to ensure sustainable growth across multip
 This Excel-based Online Retail Sales Analysis project demonstrates the complete analytics workflow from raw data preparation to executive-level dashboard reporting. Using Power Query, Pivot Tables, Pivot Charts, Slicers, Timelines, and business insight reporting, the project transforms transactional retail data into actionable business intelligence.
 
 The analysis highlights strong overall revenue performance, seasonal sales patterns, product concentration trends, and opportunities for international market growth, providing a practical example of how Excel can be used for business analytics and decision support.
+
+
+Click here to download link :-
+https://docs.google.com/spreadsheets/d/1Cj_YQKY0bN2pZGGFmgBOtO385DAYKvXq/edit?usp=drive_link&ouid=102345989155410470617&rtpof=true&sd=true
